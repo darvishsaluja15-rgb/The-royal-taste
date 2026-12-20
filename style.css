@@ -1,612 +1,464 @@
-/* ==================================
-   1. BASIC WEBSITE SETTINGS
-================================== */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
-
 body {
     font-family: 'Poppins', sans-serif;
     color: #333;
-    background-color: #ffffff;
+    background: #fff;
 }
-
-a {
-    text-decoration: none;
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
 }
-
-.section-padding {
-    padding: 85px 8%;
+.section {
+    padding: 90px 8%;
 }
-
-
-/* ==================================
-   2. NAVIGATION BAR
-================================== */
-
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.section-heading h2,
+.about-content h2 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+.section-subtitle {
+    color: #bd9654;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+/* =================================
+   NAVIGATION BAR
+================================= */
 header {
-    width: 100%;
-    background-color: #171717;
+    background: #171717;
     position: sticky;
     top: 0;
     z-index: 1000;
 }
-
 .navbar {
-    min-height: 75px;
+    min-height: 80px;
     padding: 15px 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-
 .logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
+    color: #d8ad65;
+    font-size: 24px;
     font-weight: bold;
-    color: #d6b36a;
-    letter-spacing: 2px;
+    text-decoration: none;
 }
-
+.logo span,
+footer h2 span {
+    color: #fff;
+}
 .nav-links {
     display: flex;
-    align-items: center;
-    gap: 25px;
     list-style: none;
+    gap: 25px;
 }
-
 .nav-links a {
     color: white;
+    text-decoration: none;
     font-size: 13px;
     transition: 0.3s;
 }
-
 .nav-links a:hover {
-    color: #d6b36a;
+    color: #d8ad65;
 }
-
-.nav-links .nav-booking {
-    background-color: #c7a45b;
-    color: #171717;
-    padding: 11px 18px;
+.nav-button {
+    background: #bd9654;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 13px;
     border-radius: 3px;
 }
-
-.nav-links .nav-booking:hover {
-    background-color: white;
-    color: #171717;
-}
-
 .menu-toggle {
     display: none;
     background: none;
     border: none;
     color: white;
-    font-size: 28px;
+    font-size: 27px;
     cursor: pointer;
 }
-
-
-/* ==================================
-   3. HOME SECTION
-================================== */
-
+/* =================================
+   HOME / HERO SECTION
+================================= */
 .hero {
-    min-height: 620px;
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=90");
-
-    background-size: cover;
-    background-position: center;
+    min-height: 650px;
     display: flex;
     align-items: center;
-    padding: 70px 8%;
-}
+    padding: 80px 8%;
+background:
+    linear-gradient(
+        rgba(0,0,0,0.58),
+        rgba(0,0,0,0.58)
+    ),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=90");
 
+background-size: cover;
+background-position: center;
+}
 .hero-content {
-    max-width: 700px;
     color: white;
+    max-width: 700px;
 }
-
-.welcome-text {
-    color: #e1bd70;
-    font-size: 14px;
-    letter-spacing: 5px;
+.hero-subtitle {
+    color: #e1bd7d;
+    letter-spacing: 4px;
+    font-size: 13px;
     margin-bottom: 20px;
 }
-
 .hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 6vw, 68px);
+    font-size: 60px;
     line-height: 1.2;
     margin-bottom: 20px;
 }
-
 .hero-description {
     font-size: 15px;
-    line-height: 1.9;
+    line-height: 1.8;
     margin-bottom: 30px;
-    color: #eeeeee;
-    max-width: 550px;
 }
-
-.main-button {
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.primary-button,
+.secondary-button {
     display: inline-block;
-    background-color: #c7a45b;
-    color: #171717;
-    padding: 14px 27px;
-    border: none;
+    padding: 14px 25px;
+    text-decoration: none;
     border-radius: 3px;
-    font-family: inherit;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
     transition: 0.3s;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
 }
-
-.main-button:hover {
-    background-color: #ffffff;
-    transform: translateY(-3px);
+.primary-button {
+    background: #bd9654;
+    color: white;
+    border: none;
 }
-
-
-/* ==================================
-   4. ABOUT SECTION
-================================== */
-
+.primary-button:hover {
+    background: #96713a;
+    transform: translateY(-2px);
+}
+.secondary-button {
+    color: white;
+    border: 1px solid white;
+}
+.secondary-button:hover {
+    background: white;
+    color: #171717;
+}
+/* =================================
+   ABOUT SECTION
+================================= */
 .about {
     display: flex;
     align-items: center;
-    gap: 60px;
+    gap: 55px;
 }
-
-.about-image {
-    flex: 1;
-}
-
-.about-image img {
-    width: 100%;
-    height: 450px;
-    object-fit: cover;
-    border-radius: 5px;
-}
-
+.about-image,
 .about-content {
     flex: 1;
 }
-
-.section-subtitle {
-    color: #b18a40;
-    letter-spacing: 3px;
-    font-size: 12px;
-    font-weight: 600;
-    margin-bottom: 15px;
+.about-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
 }
-
-.about-content h2,
-.section-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 38px;
-    color: #202020;
-    margin-bottom: 20px;
-}
-
-.about-content p {
-    color: #777;
+.about-content p:not(.section-subtitle) {
+    color: #666;
     line-height: 1.9;
-    font-size: 14px;
     margin-bottom: 18px;
 }
-
-
-/* ==================================
-   5. SECTION HEADINGS
-================================== */
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 45px;
+/* =================================
+   MENU SECTION
+================================= */
+.menu-section {
+    background: #f8f6f2;
 }
-
-.section-heading p:last-child {
+.section-heading > p:last-child {
     color: #777;
+    margin-top: 10px;
     font-size: 14px;
 }
-
-
-/* ==================================
-   6. ROOMS SECTION
-================================== */
-
-.rooms {
-    background-color: #f8f7f4;
-}
-
-.room-container {
+.menu-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
-
-.room-card {
-    background-color: white;
-    overflow: hidden;
-    border-radius: 5px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+.food-card {
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
     transition: 0.3s;
+    overflow: hidden;
 }
-
-.room-card:hover {
+.food-card:hover {
     transform: translateY(-7px);
 }
-
-.room-card img {
+.food-card img {
     width: 100%;
     height: 230px;
     object-fit: cover;
 }
-
-.room-details {
+.food-info {
     padding: 23px;
 }
-
-.room-details h3 {
-    font-family: 'Playfair Display', serif;
+.food-info h3 {
     font-size: 22px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
-
-.room-details p {
+.food-info p {
     color: #777;
     font-size: 13px;
     line-height: 1.8;
     min-height: 70px;
 }
-
-.room-bottom {
+.food-bottom {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 10px;
     margin-top: 20px;
-    border-top: 1px solid #eeeeee;
-    padding-top: 18px;
 }
-
-.room-bottom span {
-    color: #a17c37;
-    font-size: 14px;
+.food-bottom span {
+    color: #bd9654;
+    font-size: 19px;
     font-weight: 600;
 }
-
-.room-bottom a {
-    background-color: #202020;
-    color: white;
-    padding: 9px 13px;
-    font-size: 12px;
-    border-radius: 3px;
-}
-
-.room-bottom a:hover {
-    background-color: #c7a45b;
+.food-bottom a {
     color: #171717;
-}
-
-
-/* ==================================
-   7. FACILITIES SECTION
-================================== */
-
-.facility-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.facility-card {
-    text-align: center;
-    padding: 35px 20px;
-    background-color: #faf9f6;
-    border: 1px solid #eeeeee;
-    border-radius: 5px;
-    transition: 0.3s;
-}
-
-.facility-card:hover {
-    background-color: #202020;
-    color: white;
-    transform: translateY(-5px);
-}
-
-.facility-icon {
-    font-size: 35px;
-    margin-bottom: 15px;
-}
-
-.facility-card h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-.facility-card p {
-    color: #888;
+    text-decoration: none;
     font-size: 13px;
-    line-height: 1.7;
+    font-weight: 600;
 }
+/* =================================
+   SPECIALS SECTION
+================================= */
+.specials {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+background:
+    linear-gradient(
+        rgba(0,0,0,0.68),
+        rgba(0,0,0,0.68)
+    ),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1800&q=85");
 
-.facility-card:hover p {
-    color: #ddd;
+background-size: cover;
+background-position: center;
+
+color: white;
 }
-
-
-/* ==================================
-   8. GALLERY SECTION
-================================== */
-
+.special-content {
+    max-width: 650px;
+}
+.special-content h2 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+.special-content p:not(.section-subtitle) {
+    color: #eee;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+/* =================================
+   GALLERY SECTION
+================================= */
 .gallery {
-    background-color: #f8f7f4;
+    background: #f8f6f2;
 }
-
 .gallery-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 15px;
 }
-
 .gallery-container img {
     width: 100%;
-    height: 240px;
+    height: 250px;
     object-fit: cover;
-    border-radius: 5px;
     transition: 0.3s;
 }
-
 .gallery-container img:hover {
     transform: scale(1.03);
 }
-
-
-/* ==================================
-   9. BOOKING SECTION
-================================== */
-
-.booking-form {
-    max-width: 800px;
+/* =================================
+   RESERVATION SECTION
+================================= */
+.reservation-form {
+    max-width: 750px;
     margin: auto;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
     padding: 35px;
-    background-color: #faf9f6;
-    border: 1px solid #eeeeee;
-    border-radius: 5px;
+    background: #f8f6f2;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 22px;
 }
-
 .form-group {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 8px;
 }
-
 .form-group label {
     font-size: 13px;
     font-weight: 600;
 }
-
 .form-group input,
 .form-group select {
     width: 100%;
     padding: 13px;
-    border: 1px solid #dddddd;
-    border-radius: 3px;
-    background-color: white;
-    font-family: inherit;
-    font-size: 13px;
+    border: 1px solid #ddd;
+    background: white;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
 }
-
 .form-group input:focus,
 .form-group select:focus {
-    outline: none;
-    border-color: #c7a45b;
+    border-color: #bd9654;
 }
-
-.booking-button {
+.form-button {
     grid-column: 1 / -1;
     width: 100%;
-}
-
-.booking-message {
-    grid-column: 1 / -1;
-    text-align: center;
     font-size: 14px;
-    color: #276b3a;
-    font-weight: 500;
 }
-
-
-/* ==================================
-   10. CONTACT SECTION
-================================== */
-
+/* =================================
+   CONTACT SECTION
+================================= */
 .contact {
-    background-color: #f8f7f4;
+    background: #f8f6f2;
 }
-
 .contact-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 20px;
 }
-
 .contact-card {
-    background-color: white;
     text-align: center;
-    padding: 35px 20px;
-    border-radius: 5px;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+    background: white;
+    padding: 30px 15px;
 }
-
+.contact-card span {
+    font-size: 35px;
+}
 .contact-card h3 {
-    font-family: 'Playfair Display', serif;
-    margin-bottom: 12px;
+    margin: 12px 0;
 }
-
 .contact-card p {
     color: #777;
     font-size: 13px;
 }
-
-
-/* ==================================
-   11. FOOTER
-================================== */
-
+/* =================================
+   FOOTER
+================================= */
 footer {
-    background-color: #171717;
-    text-align: center;
-    padding: 50px 20px 20px;
+    background: #171717;
     color: white;
+    text-align: center;
+    padding: 45px 15px;
 }
-
 footer h2 {
-    color: #d6b36a;
-    font-family: 'Playfair Display', serif;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
+    color: #d8ad65;
+    font-size: 27px;
+    margin-bottom: 12px;
 }
-
 footer p {
     font-size: 13px;
-    color: #bbbbbb;
-    margin-bottom: 20px;
+    color: #ccc;
 }
-
-.footer-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin: 25px 0;
-}
-
-.footer-links a {
-    color: white;
-    font-size: 13px;
-}
-
-.footer-links a:hover {
-    color: #d6b36a;
-}
-
 .copyright {
+    margin-top: 25px;
     border-top: 1px solid #444;
     padding-top: 20px;
-    margin-top: 25px;
 }
-
-
-/* ==================================
-   12. MOBILE RESPONSIVE DESIGN
-================================== */
-
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
 @media (max-width: 900px) {
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background-color: #171717;
-        flex-direction: column;
-        align-items: center;
-        padding: 25px;
-        gap: 22px;
-    }
-
-    .nav-links.active {
-        display: flex;
-    }
-
-    .about {
-        flex-direction: column;
-    }
-
-    .room-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .facility-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .gallery-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
+.nav-links {
+    gap: 12px;
 }
 
-@media (max-width: 600px) {
-
-    .section-padding {
-        padding: 60px 6%;
-    }
-
-    .logo {
-        font-size: 19px;
-    }
-
-    .hero {
-        min-height: 550px;
-    }
-
-    .hero h1 {
-        font-size: 42px;
-    }
-
-    .about-content h2,
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    .room-container {
-        grid-template-columns: 1fr;
-    }
-
-    .facility-container {
-        grid-template-columns: 1fr;
-    }
-
-    .gallery-container {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .gallery-container img {
-        height: 160px;
-    }
-
-    .contact-container {
-        grid-template-columns: 1fr;
-    }
-
-    .booking-form {
-        grid-template-columns: 1fr;
-        padding: 22px;
-    }
-
-    .booking-button,
-    .booking-message {
-        grid-column: 1;
-    }
-
+.menu-container {
+    grid-template-columns: repeat(2, 1fr);
 }
+
+.gallery-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 650px) {
+.navbar {
+    flex-wrap: wrap;
+}
+
+.menu-toggle {
+    display: block;
+}
+
+.nav-button {
+    display: none;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 20px 0 5px;
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+.hero {
+    min-height: 550px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.section {
+    padding: 65px 6%;
+}
+
+.section-heading h2,
+.about-content h2 {
+    font-size: 30px;
+}
+
+.about {
+    flex-direction: column;
+}
+
+.about-image img {
+    height: 300px;
+}
+
+.menu-container,
+.gallery-container,
+.contact-container {
+    grid-template-columns: 1fr;
+}
+
+.reservation-form {
+    grid-template-columns: 1fr;
+    padding: 22px;
+}
+
+.form-button {
+    grid-column: 1;
+}
+
+.special-content h2 {
+    font-size: 32px;
+}
+}
+</CodeBlock>

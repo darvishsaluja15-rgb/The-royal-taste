@@ -1,454 +1,448 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Royal Taste | Restaurant</title>
 
-    <title>Grand Palace Hotel | Luxury Stay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Connect CSS file -->
-    <link rel="stylesheet" href="style.css">
-</head>
+<link rel="stylesheet" href="style.css"><!-- NAVIGATION BAR -->
+<header>
+    <nav class="navbar">
 
-<body>
+        <a href="#home" class="logo">THE ROYAL TASTE<span>.</span></a>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav class="navbar">
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specials">Specials</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-            <a href="#home" class="logo">GRAND PALACE</a>
+        <a href="#reservation" class="nav-button">Book a Table</a>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
-                ☰
-            </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#rooms">Rooms</a></li>
-                <li><a href="#facilities">Facilities</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#booking" class="nav-booking">Book Now</a></li>
-            </ul>
+    </nav>
+</header>
 
-        </nav>
-    </header>
 
+<!-- HOME SECTION -->
+<section class="hero" id="home">
 
-    <!-- Home Section -->
-    <section class="hero" id="home">
+    <div class="hero-content">
 
-        <div class="hero-content">
+        <p class="hero-subtitle">WELCOME TO THE ROYAL TASTE</p>
 
-            <p class="welcome-text">WELCOME TO GRAND PALACE</p>
+        <h1>Experience The Art Of Fine Dining</h1>
 
-            <h1>Experience Luxury<br>Like Never Before</h1>
-
-            <p class="hero-description">
-                Enjoy comfort, elegance and unforgettable hospitality
-                at our beautiful luxury hotel.
-            </p>
-
-            <a href="#rooms" class="main-button">Explore Our Rooms</a>
-
-        </div>
-
-    </section>
-
-
-    <!-- About Section -->
-    <section class="about section-padding" id="about">
-
-        <div class="about-image">
-            <img
-                src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85"
-                alt="Beautiful luxury hotel room">
-        </div>
-
-        <div class="about-content">
-
-            <p class="section-subtitle">ABOUT OUR HOTEL</p>
-
-            <h2>A Perfect Place To Relax And Enjoy</h2>
-
-            <p>
-                Welcome to Grand Palace Hotel, where luxury meets comfort.
-                Our hotel offers beautifully designed rooms, excellent
-                hospitality and wonderful facilities.
-            </p>
-
-            <p>
-                Whether you are travelling with family, friends or for
-                business, we aim to make every stay special.
-            </p>
-
-            <a href="#contact" class="main-button">Discover More</a>
-
-        </div>
-
-    </section>
-
-
-    <!-- Rooms Section -->
-    <section class="rooms section-padding" id="rooms">
-
-        <div class="section-heading">
-
-            <p class="section-subtitle">OUR ACCOMMODATION</p>
-
-            <h2>Explore Our Rooms</h2>
-
-            <p>Choose the perfect room for your comfortable stay.</p>
-
-        </div>
-
-
-        <div class="room-container">
-
-            <!-- Room 1 -->
-            <div class="room-card">
-
-                <img
-                    src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85"
-                    alt="Deluxe hotel room">
-
-                <div class="room-details">
-
-                    <h3>Deluxe Room</h3>
-
-                    <p>
-                        A beautiful and comfortable room with modern
-                        amenities for a relaxing stay.
-                    </p>
-
-                    <div class="room-bottom">
-                        <span>₹3,500 / Night</span>
-                        <a href="#booking">Book Now</a>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Room 2 -->
-            <div class="room-card">
-
-                <img
-                    src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85"
-                    alt="Luxury suite">
-
-                <div class="room-details">
-
-                    <h3>Luxury Suite</h3>
-
-                    <p>
-                        Experience premium comfort with spacious
-                        interiors and elegant furniture.
-                    </p>
-
-                    <div class="room-bottom">
-                        <span>₹5,500 / Night</span>
-                        <a href="#booking">Book Now</a>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Room 3 -->
-            <div class="room-card">
-
-                <img
-                    src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
-                    alt="Presidential room">
-
-                <div class="room-details">
-
-                    <h3>Presidential Suite</h3>
-
-                    <p>
-                        Enjoy an exclusive experience with beautiful
-                        interiors and luxurious comfort.
-                    </p>
-
-                    <div class="room-bottom">
-                        <span>₹8,500 / Night</span>
-                        <a href="#booking">Book Now</a>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Facilities Section -->
-    <section class="facilities section-padding" id="facilities">
-
-        <div class="section-heading">
-
-            <p class="section-subtitle">OUR SERVICES</p>
-
-            <h2>Hotel Facilities</h2>
-
-            <p>Everything you need for a wonderful experience.</p>
-
-        </div>
-
-
-        <div class="facility-container">
-
-            <div class="facility-card">
-                <div class="facility-icon">🏊</div>
-                <h3>Swimming Pool</h3>
-                <p>Relax and enjoy our beautiful swimming pool.</p>
-            </div>
-
-            <div class="facility-card">
-                <div class="facility-icon">🍽️</div>
-                <h3>Restaurant</h3>
-                <p>Enjoy delicious meals prepared by our chefs.</p>
-            </div>
-
-            <div class="facility-card">
-                <div class="facility-icon">💆</div>
-                <h3>Spa & Wellness</h3>
-                <p>Refresh your mind and enjoy a relaxing experience.</p>
-            </div>
-
-            <div class="facility-card">
-                <div class="facility-icon">🏋️</div>
-                <h3>Fitness Centre</h3>
-                <p>Stay active in our modern fitness centre.</p>
-            </div>
-
-            <div class="facility-card">
-                <div class="facility-icon">📶</div>
-                <h3>Free Wi-Fi</h3>
-                <p>Stay connected throughout your visit.</p>
-            </div>
-
-            <div class="facility-card">
-                <div class="facility-icon">🚗</div>
-                <h3>Free Parking</h3>
-                <p>Convenient parking for our hotel guests.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Gallery Section -->
-    <section class="gallery section-padding" id="gallery">
-
-        <div class="section-heading">
-
-            <p class="section-subtitle">OUR MEMORIES</p>
-
-            <h2>Hotel Gallery</h2>
-
-            <p>Take a look at our beautiful hotel.</p>
-
-        </div>
-
-
-        <div class="gallery-container">
-
-            <img
-                src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85"
-                alt="Hotel swimming pool">
-
-            <img
-                src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=85"
-                alt="Luxury hotel exterior">
-
-            <img
-                src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85"
-                alt="Hotel resort">
-
-            <img
-                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85"
-                alt="Hotel restaurant">
-
-        </div>
-
-    </section>
-
-
-    <!-- Booking Section -->
-    <section class="booking section-padding" id="booking">
-
-        <div class="section-heading">
-
-            <p class="section-subtitle">RESERVE YOUR STAY</p>
-
-            <h2>Book Your Room</h2>
-
-            <p>Fill in the details below to request a reservation.</p>
-
-        </div>
-
-
-        <form class="booking-form" id="bookingForm">
-
-            <div class="form-group">
-                <label for="guestName">Your Name</label>
-                <input
-                    type="text"
-                    id="guestName"
-                    placeholder="Enter your name"
-                    required>
-            </div>
-
-
-            <div class="form-group">
-                <label for="guestEmail">Email Address</label>
-                <input
-                    type="email"
-                    id="guestEmail"
-                    placeholder="Enter your email"
-                    required>
-            </div>
-
-
-            <div class="form-group">
-                <label for="guestPhone">Phone Number</label>
-                <input
-                    type="tel"
-                    id="guestPhone"
-                    placeholder="Enter your phone number"
-                    required>
-            </div>
-
-
-            <div class="form-group">
-                <label for="roomType">Select Room</label>
-
-                <select id="roomType" required>
-                    <option value="">Choose a room</option>
-                    <option value="Deluxe Room">Deluxe Room</option>
-                    <option value="Luxury Suite">Luxury Suite</option>
-                    <option value="Presidential Suite">Presidential Suite</option>
-                </select>
-
-            </div>
-
-
-            <div class="form-group">
-                <label for="checkIn">Check-in Date</label>
-                <input type="date" id="checkIn" required>
-            </div>
-
-
-            <div class="form-group">
-                <label for="checkOut">Check-out Date</label>
-                <input type="date" id="checkOut" required>
-            </div>
-
-
-            <div class="form-group">
-                <label for="guests">Number of Guests</label>
-
-                <select id="guests" required>
-                    <option value="1">1 Guest</option>
-                    <option value="2" selected>2 Guests</option>
-                    <option value="3">3 Guests</option>
-                    <option value="4">4 Guests</option>
-                    <option value="5">5 Guests</option>
-                    <option value="6">6 Guests</option>
-                </select>
-
-            </div>
-
-
-            <button type="submit" class="main-button booking-button">
-                Request Booking
-            </button>
-
-            <p id="bookingMessage" class="booking-message" aria-live="polite"></p>
-
-        </form>
-
-    </section>
-
-
-    <!-- Contact Section -->
-    <section class="contact section-padding" id="contact">
-
-        <div class="section-heading">
-
-            <p class="section-subtitle">GET IN TOUCH</p>
-
-            <h2>Contact Us</h2>
-
-            <p>We would love to hear from you.</p>
-
-        </div>
-
-
-        <div class="contact-container">
-
-            <div class="contact-card">
-                <div class="facility-icon">📍</div>
-                <h3>Our Address</h3>
-                <p>Enter your hotel address here</p>
-            </div>
-
-
-            <div class="contact-card">
-                <div class="facility-icon">📞</div>
-                <h3>Phone Number</h3>
-                <p>+91 98765 43210</p>
-            </div>
-
-
-            <div class="contact-card">
-                <div class="facility-icon">✉️</div>
-                <h3>Email Address</h3>
-                <p>info@grandpalace.com</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <h2>GRAND PALACE HOTEL</h2>
-
-        <p>Experience comfort, luxury and unforgettable hospitality.</p>
-
-        <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#rooms">Rooms</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <p class="copyright">
-            © <span id="currentYear"></span> Grand Palace Hotel.
-            All Rights Reserved.
+        <p class="hero-description">
+            Delicious food, beautiful moments and unforgettable flavours.
+            Discover a dining experience made with passion.
         </p>
 
-    </footer>
+        <div class="hero-buttons">
+            <a href="#menu" class="primary-button">Explore Our Menu</a>
+            <a href="#reservation" class="secondary-button">Reserve a Table</a>
+        </div>
+
+    </div>
+
+</section>
 
 
-    <!-- Connect JavaScript file -->
-    <script src="script.js"></script>
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
 
-</body>
-</html>
+    <div class="about-image">
+        <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85"
+            alt="Restaurant dining experience">
+    </div>
+
+    <div class="about-content">
+
+        <p class="section-subtitle">OUR STORY</p>
+
+        <h2>Where Every Meal Becomes A Memory</h2>
+
+        <p>
+            Welcome to The Royal Taste, a place where great food meets
+            wonderful hospitality.
+        </p>
+
+        <p>
+            We believe that food is more than just a meal. It is an
+            experience that brings people together. Our chefs prepare
+            every dish with care, passion and fresh ingredients.
+        </p>
+
+        <a href="#contact" class="primary-button">Discover More</a>
+
+    </div>
+
+</section>
+
+
+<!-- MENU SECTION -->
+<section class="menu-section section" id="menu">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">OUR MENU</p>
+
+        <h2>Discover Our Delicious Menu</h2>
+
+        <p>Fresh ingredients, amazing flavours and unforgettable dishes.</p>
+
+    </div>
+
+
+    <div class="menu-container">
+
+        <!-- FOOD ITEM 1 -->
+        <div class="food-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85"
+                alt="Italian pizza">
+
+            <div class="food-info">
+
+                <h3>Italian Pizza</h3>
+
+                <p>
+                    Freshly baked pizza with cheese, vegetables
+                    and delicious toppings.
+                </p>
+
+                <div class="food-bottom">
+                    <span>₹299</span>
+                    <a href="#reservation">Order Now</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD ITEM 2 -->
+        <div class="food-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85"
+                alt="Classic burger">
+
+            <div class="food-info">
+
+                <h3>Classic Burger</h3>
+
+                <p>
+                    A juicy burger served with fresh vegetables
+                    and our special sauce.
+                </p>
+
+                <div class="food-bottom">
+                    <span>₹199</span>
+                    <a href="#reservation">Order Now</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD ITEM 3 -->
+        <div class="food-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=85"
+                alt="Vegetable fried rice">
+
+            <div class="food-info">
+
+                <h3>Special Fried Rice</h3>
+
+                <p>
+                    Delicious rice prepared with fresh vegetables
+                    and aromatic spices.
+                </p>
+
+                <div class="food-bottom">
+                    <span>₹249</span>
+                    <a href="#reservation">Order Now</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD ITEM 4 -->
+        <div class="food-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85"
+                alt="Indian curry">
+
+            <div class="food-info">
+
+                <h3>Royal Indian Curry</h3>
+
+                <p>
+                    Rich and flavourful Indian curry prepared
+                    with traditional spices.
+                </p>
+
+                <div class="food-bottom">
+                    <span>₹349</span>
+                    <a href="#reservation">Order Now</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD ITEM 5 -->
+        <div class="food-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=85"
+                alt="Chocolate dessert">
+
+            <div class="food-info">
+
+                <h3>Chocolate Dessert</h3>
+
+                <p>
+                    A sweet and creamy dessert for the perfect
+                    ending to your meal.
+                </p>
+
+                <div class="food-bottom">
+                    <span>₹179</span>
+                    <a href="#reservation">Order Now</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD ITEM 6 -->
+        <div class="food-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=800&q=85"
+                alt="Fresh fruit drink">
+
+            <div class="food-info">
+
+                <h3>Fresh Fruit Drink</h3>
+
+                <p>
+                    A refreshing drink prepared with delicious
+                    fresh fruit flavours.
+                </p>
+
+                <div class="food-bottom">
+                    <span>₹129</span>
+                    <a href="#reservation">Order Now</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SPECIAL DISHES SECTION -->
+<section class="specials section" id="specials">
+
+    <div class="special-content">
+
+        <p class="section-subtitle">CHEF'S SPECIAL</p>
+
+        <h2>Made With Love, Served With Passion</h2>
+
+        <p>
+            Discover our chef's carefully prepared special dishes,
+            made with fresh ingredients and unforgettable flavours.
+        </p>
+
+        <a href="#reservation" class="primary-button">Book Your Table</a>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY SECTION -->
+<section class="gallery section" id="gallery">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">OUR GALLERY</p>
+
+        <h2>A Taste Of Our Restaurant</h2>
+
+    </div>
+
+    <div class="gallery-container">
+
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85"
+            alt="Restaurant interior">
+
+        <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=85"
+            alt="Fine dining food">
+
+        <img
+            src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=800&q=85"
+            alt="Restaurant food">
+
+        <img
+            src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=85"
+            alt="Restaurant seating">
+
+    </div>
+
+</section>
+
+
+<!-- RESERVATION SECTION -->
+<section class="reservation section" id="reservation">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">RESERVATION</p>
+
+        <h2>Book Your Table</h2>
+
+        <p>Plan your next dining experience with us.</p>
+
+    </div>
+
+
+    <form class="reservation-form" id="reservationForm">
+
+        <div class="form-group">
+            <label for="customerName">Your Name</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your name"
+                required>
+        </div>
+
+
+        <div class="form-group">
+            <label for="customerEmail">Email Address</label>
+            <input
+                type="email"
+                id="customerEmail"
+                placeholder="Enter your email"
+                required>
+        </div>
+
+
+        <div class="form-group">
+            <label for="reservationDate">Reservation Date</label>
+            <input type="date" id="reservationDate" required>
+        </div>
+
+
+        <div class="form-group">
+            <label for="reservationTime">Reservation Time</label>
+            <input type="time" id="reservationTime" required>
+        </div>
+
+
+        <div class="form-group">
+            <label for="numberOfGuests">Number of Guests</label>
+            <select id="numberOfGuests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+            </select>
+        </div>
+
+
+        <button type="submit" class="primary-button form-button">
+            Confirm Reservation
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact section" id="contact">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">CONTACT US</p>
+
+        <h2>We Would Love To Hear From You</h2>
+
+    </div>
+
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <span>📍</span>
+            <h3>Our Location</h3>
+            <p>Your Restaurant Address, India</p>
+        </div>
+
+
+        <div class="contact-card">
+            <span>📞</span>
+            <h3>Phone Number</h3>
+            <p>+91 98765 43210</p>
+        </div>
+
+
+        <div class="contact-card">
+            <span>✉️</span>
+            <h3>Email Address</h3>
+            <p>hello@theroyaltaste.com</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <h2>THE ROYAL TASTE<span>.</span></h2>
+
+    <p>Good Food. Great Moments. Beautiful Memories.</p>
+
+    <p class="copyright">
+        © 2026 The Royal Taste. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT FILE -->
+<script src="script.js"></script>
